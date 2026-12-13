@@ -4,7 +4,7 @@ O HerCall combina indicadores sobre violência contra mulheres com informações
 
 > Este documento descreve o desenho lógico do pipeline e as tabelas identificadas no projeto. A coleta, tradução e publicação ainda dependem de etapas executadas em notebooks/Google Sheets; o fluxo completo não deve ser tratado como automação integral já validada.
 
-![Diagrama do pipeline de dados do HerCall](assets/hercall-data-pipeline.svg)
+![Diagrama do pipeline de dados do HerCall](data/docs/hercall-data-pipeline (1).svg)
 
 ## Visão geral do fluxo
 

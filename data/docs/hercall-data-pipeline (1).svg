@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">Pipeline de dados do HerCall</title>
+  <desc id="desc">Fluxo desde fontes públicas e comunitárias, ingestão e preparação no BigQuery, até as saídas Power BI e portal HerCall.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#557087"/></marker>
+    <style>
+      .bg{fill:#f7f9fc}.title{font:700 34px Arial,sans-serif;fill:#17304e}.subtitle{font:16px Arial,sans-serif;fill:#52687d}
+      .section{font:700 17px Arial,sans-serif;fill:#17304e}.head{font:700 17px Arial,sans-serif;fill:#17304e}.body{font:14px Arial,sans-serif;fill:#354b61}.small{font:12px Arial,sans-serif;fill:#536a7e}
+      .box{fill:#fff;stroke:#c8d5e1;stroke-width:2;rx:14}.blue{fill:#eaf2f8;stroke:#8eacc3}.pink{fill:#fff0f6;stroke:#d985ad}.green{fill:#edf7f3;stroke:#8bbca8}.navy{fill:#17304e;stroke:#17304e}.white{fill:#fff}
+      .arrow{fill:none;stroke:#557087;stroke-width:2.5;marker-end:url(#arrow)}.dash{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="900"/>
+  <text x="64" y="68" class="title">HerCall | Pipeline de dados</text>
+  <text x="64" y="98" class="subtitle">Do dado de origem à análise e à informação de apoio no portal</text>
+
+  <rect x="64" y="132" width="1152" height="190" rx="18" fill="#ffffff" stroke="#d6e0e9" stroke-width="2"/>
+  <text x="88" y="164" class="section">1 · Fontes</text>
+  <rect x="88" y="184" width="332" height="112" class="box blue"/>
+  <text x="108" y="212" class="head">Fontes públicas de indicadores</text>
+  <text x="108" y="238" class="body">UN Women · UNODC · ONU/OMS · WPP</text>
+  <text x="108" y="261" class="body">OIT · SINESP · SINAN · INSS</text>
+  <text x="108" y="283" class="small">Séries globais e dados brasileiros</text>
+  <rect x="474" y="184" width="332" height="112" class="box pink"/>
+  <text x="494" y="212" class="head">Diretórios de serviços</text>
+  <text x="494" y="238" class="body">NO MORE · WAVE</text>
+  <text x="494" y="261" class="body">Contatos · abrigos · recursos locais</text>
+  <text x="494" y="283" class="small">Nome, telefone, endereço, links e fonte</text>
+  <rect x="860" y="184" width="332" height="112" class="box pink"/>
+  <text x="880" y="212" class="head">Contribuição comunitária</text>
+  <text x="880" y="238" class="body">Formulário Help Us</text>
+  <text x="880" y="261" class="body">Leis · serviços · recursos aprovados</text>
+  <text x="880" y="283" class="small">Revisão antes da publicação</text>
+
+  <path d="M254 322 V357 H640" class="arrow"/><path d="M640 322 V357" class="arrow"/><path d="M1026 322 V357 H640" class="arrow"/>
+  <rect x="448" y="370" width="384" height="112" class="box blue"/>
+  <text x="640" y="402" text-anchor="middle" class="head">2 · Ingestão e preparação</text>
+  <text x="640" y="430" text-anchor="middle" class="body">Python / notebooks · validação · padronização ISO</text>
+  <text x="640" y="454" text-anchor="middle" class="body">deduplicação · revisão · traduções em planilhas</text>
+
+  <path d="M640 482 V520" class="arrow"/>
+  <rect x="256" y="532" width="768" height="118" class="box navy"/>
+  <text x="640" y="567" text-anchor="middle" class="head white">3 · BigQuery | dataset hercall</text>
+  <text x="640" y="596" text-anchor="middle" class="body white">Tabelas de origem + tabelas traduzidas + views de referência e análise</text>
+  <text x="640" y="622" text-anchor="middle" class="small white">Camada central para consulta e preparação das saídas</text>
+
+  <path d="M470 650 V690 H326 V716" class="arrow"/><path d="M810 650 V690 H954 V716" class="arrow"/>
+  <rect x="92" y="728" width="468" height="112" class="box green"/>
+  <text x="326" y="760" text-anchor="middle" class="head">4A · Análise</text>
+  <text x="326" y="788" text-anchor="middle" class="body">Views analíticas → Power BI</text>
+  <text x="326" y="812" text-anchor="middle" class="small">Indicadores globais e recortes do Brasil</text>
+  <rect x="720" y="728" width="468" height="112" class="box pink"/>
+  <text x="954" y="760" text-anchor="middle" class="head">4B · Publicação do portal</text>
+  <text x="954" y="788" text-anchor="middle" class="body">Exportador Python → data/hercall.json</text>
+  <text x="954" y="812" text-anchor="middle" class="small">Portal estático → contatos, leis e recursos por país</text>
+  <text x="640" y="876" text-anchor="middle" class="small">Desenho lógico: etapas de notebook/planilha e automação de publicação ainda podem exigir execução ou validação manual.</text>
+</svg>

@@ -18,7 +18,7 @@ O HerCall combina indicadores sobre violência contra mulheres com informações
 
 Os nomes abaixo correspondem às tabelas e views usados ou documentados no projeto. O conjunto disponível pode variar conforme a etapa do ETL executada.
 
-### Indicadores e análise
+### Indicadores e análise (biavascobv) (https://github.com/biavascobv/Hercall_DataAnalysis_Violence-Against-Women)
 
 | Tabela ou view | Conteúdo e finalidade |
 | --- | --- |

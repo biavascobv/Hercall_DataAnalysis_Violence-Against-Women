@@ -93,12 +93,3 @@ A disponibilidade e o último ano variam por indicador e por país. Por isso, co
 - [NO MORE Directory](https://nomoredirectory.org/)
 - [WAVE Network — Find Help](https://wave-network.org/find-help/)
 
-## Estrutura sugerida no repositório
-
-```text
-README.md
-assets/
-└── hercall-data-pipeline.svg
-```
-
-Copie o conteúdo deste README para a raiz do repositório do HerCall, caso queira que esta documentação seja a página inicial do GitHub. O SVG pode permanecer em `assets/` para que a imagem continue aparecendo no README.
